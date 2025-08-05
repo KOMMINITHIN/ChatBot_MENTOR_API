@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+python-multipart
+sentence-transformers
+faiss-cpu
+requests
+beautifulsoup4
+PyPDF2 
